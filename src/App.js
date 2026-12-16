@@ -1,30 +1,42 @@
 import "./App.css";
-// import Hero from "./Components/Hero";
-import Header from "./components/header/Header";
-import Home from "./components/home/Home";
-import About from "./components/about/About";
-import Skills from "./components/skills/Skills";
-import Services from "./components/services/Services";
-import Qualification from "./components/qualification/Qualification";
-import Projects from "./components/projects/Projects";
-import Contact from "./components/contact/Contact";
-import Footer from "./components/footer/Footer";
+import Header from "./components/Header";
+import {
+  Hero,
+  OnThisPage,
+  About,
+  Work,
+  Experience,
+  Process,
+  Services,
+  Ticker,
+  Stack,
+  Contact,
+  BackToTop,
+} from "./components/Sections";
+import { useReveal } from "./hooks";
 
 function App() {
+  useReveal();
   return (
-    <div>
+    <>
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
       <Header />
-      <main className="main">
-        <Home />
+      <Hero />
+      <main id="main" className="page">
+        <OnThisPage />
         <About />
-        <Skills />
+        <Work />
+        <Experience />
+        <Process />
         <Services />
-        <Qualification />
-        <Projects />
-        <Contact />
-        <Footer />
+        <Ticker />
+        <Stack />
       </main>
-    </div>
+      <Contact />
+      <BackToTop />
+    </>
   );
 }
 

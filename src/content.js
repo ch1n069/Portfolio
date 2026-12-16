@@ -12,8 +12,6 @@ export const profile = {
   role: "Full-Stack Engineer",
   location: "Nairobi",
   country: "Kenya",
-  // Your new CV says brunolapachino@ (one "l"); the old CV and site say brunolalpachino@.
-  // Check which one is right and change it here.
   email: "brunolalpachino@gmail.com",
   phone: "+254 797 650 377",
   linkedin: "https://www.linkedin.com/in/bruno-gatiba-b8bb6b182/",

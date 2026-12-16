@@ -4,16 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#7a1e33" />
-    <title>Bruno Gatiba | Full-stack Software Engineer</title>
+    <title>Bruno Gatiba | Full-Stack Engineer</title>
     <meta
       name="description"
-      content="Bruno Gatiba is a full-stack software engineer in Kenya who designs and builds web and mobile products with React, React Native, Django and Node.js."
+      content="Bruno Gatiba is a full-stack engineer in Nairobi, Kenya, building web apps with React and TypeScript on the front end and Python (Django, FastAPI) on the back end, for B2B SaaS and fintech teams."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Bruno Gatiba | Full-stack Software Engineer" />
+    <meta property="og:title" content="Bruno Gatiba | Full-Stack Engineer" />
     <meta
       property="og:description"
-      content="Full-stack software engineer building web and mobile products end to end."
+      content="Full-stack engineer in Nairobi: React, TypeScript, Python, payments and performance."
     />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
@@ -23,11 +23,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap"
     />
   </head>
   <body>
     <noscript>You need to enable JavaScript to view this portfolio.</noscript>
     <div id="root"></div>
+    <!-- Lets Netlify detect the contact form at deploy time; the real form is in React. -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="name" /><input name="email" /><input name="phone" /><input name="subject" />
+      <textarea name="message"></textarea><input name="bot-field" />
+    </form>
   </body>
 </html>
